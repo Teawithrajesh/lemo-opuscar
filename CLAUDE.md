@@ -30,5 +30,7 @@
 
 ## अगला स्टेप
 
+- मालिक का असली सवाल: क्या premium cinematic quality बन सकती है? "एक दीया" test उनके काम की नहीं थी। जवाब दिया: stylized/animated cinematic हाँ, photoreal live-action नहीं (उसके लिए AI video tools)। अगला: मालिक gallery demos देखकर तय करेगा।
+
 - मालिक अगली फ़िल्म के लिए style और कहानी चुनेगा (सुझाए गए: Chinese Ink Wash, Shadow Puppetry, Paper-cut Lightbox, Watercolor Brush, Chalkboard)।
 - पूरी फ़िल्म शुरू करने से पहले पूछना है (नियम 3)।
